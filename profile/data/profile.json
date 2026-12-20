@@ -1,0 +1,263 @@
+{
+  "name": "Mark Angel M. Guevarra",
+  "handle": "MarkAngelGuevarra",
+  "headline": "Cybersecurity Specialist · Web3 & Full-Stack Builder",
+  "tagline": "BSIT 4 (Network Administration & Security Management) @ Baliuag University · Cybersecurity Specialist · Web3 & Full-Stack Builder · WHCL 2025 Champion",
+  "location": "Baliuag, Bulacan, Philippines",
+  "summary": "BSIT 4 (Network Administration & Security Management) student at Baliuag University and WHCL 2025 Champion building secure Web3 protocols on Stellar Soroban, full-stack applications, and automated security tooling.",
+  "availability": "Open to cybersecurity & Web3 roles",
+  "current": {
+    "role": "IT Operations Intern",
+    "company": "Telework PH Outsourcing Solutions Inc.",
+    "since": "2026-08"
+  },
+  "experience": [
+    {
+      "role": "IT Operations Intern",
+      "company": "Telework PH Outsourcing Solutions Inc.",
+      "start": "2026-08",
+      "end": "2026-12",
+      "highlights": [
+        "600 hrs: enterprise BPO workstation support",
+        "LAN/NxFilter remediation and hardware triage"
+      ]
+    },
+    {
+      "role": "Champion",
+      "company": "World Computer Hacker League (WHCL) 2025",
+      "start": "2025-01",
+      "end": "2025-12",
+      "highlights": [
+        "Web3 and smart contract engineering"
+      ]
+    },
+    {
+      "role": "Student Representative",
+      "company": "Cisco Student Congress, Baliuag University CITE",
+      "start": "2024-01",
+      "end": "2024-12",
+      "highlights": [
+        "Represented Baliuag University CITE in networking and cyber defense"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. in Information Technology (Network Administration & Security Management)",
+      "school": "Baliuag University",
+      "year": "2022-2026"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cybersecurity Professional",
+      "issuer": "Google",
+      "year": "2025"
+    },
+    {
+      "name": "Google SecOps (SIEM)",
+      "issuer": "Google",
+      "year": "2025"
+    },
+    {
+      "name": "Google IT Automation with Python",
+      "issuer": "Google",
+      "year": "2025"
+    },
+    {
+      "name": "AWS Cloud Operations",
+      "issuer": "AWS",
+      "year": "2025"
+    },
+    {
+      "name": "Cisco Networking & Cyber Defense",
+      "issuer": "Cisco",
+      "year": "2025"
+    },
+    {
+      "name": "Microsoft Office Specialist (950/1000)",
+      "issuer": "Microsoft",
+      "year": "2024"
+    }
+  ],
+  "projects": [
+    {
+      "name": "gigpay",
+      "description": "Non-custodial freelance escrow on Stellar Soroban (Stellar Instaward recipient).",
+      "stack": [
+        "JavaScript",
+        "Stellar Soroban",
+        "Web3"
+      ],
+      "repo": "MarkAngelGuevarra/gigpay",
+      "url": "https://www.gigpay.tech"
+    },
+    {
+      "name": "klass-pay",
+      "description": "Web3 classroom and campus payment platform on Stellar.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Stellar"
+      ],
+      "repo": "MarkAngelGuevarra/klass-pay",
+      "url": "https://klass-pay.vercel.app"
+    },
+    {
+      "name": "zk-compliance-gate",
+      "description": "Zero-knowledge privacy-preserving compliance verification gate.",
+      "stack": [
+        "JavaScript",
+        "Zero-Knowledge",
+        "Web3"
+      ],
+      "repo": "MarkAngelGuevarra/zk-compliance-gate",
+      "url": "https://zk-compliance-gate.vercel.app"
+    },
+    {
+      "name": "gigpay-shield",
+      "description": "Security and verification shield for Web3 escrow workflows.",
+      "stack": [
+        "TypeScript",
+        "Security",
+        "Web3"
+      ],
+      "repo": "MarkAngelGuevarra/gigpay-shield",
+      "url": "https://gigpay-shield-green.vercel.app"
+    },
+    {
+      "name": "padalax",
+      "description": "Cross-border remittance web application.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "repo": "MarkAngelGuevarra/padalax",
+      "url": "https://padalax.vercel.app"
+    },
+    {
+      "name": "soroban-auditor",
+      "description": "Hybrid Python AST static security analyzer (SAST) for Stellar Soroban smart contracts.",
+      "stack": [
+        "Python",
+        "AST",
+        "SAST"
+      ],
+      "repo": "MarkAngelGuevarra/soroban-auditor",
+      "url": null
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "Rust",
+      "C#",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks": [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js"
+    ],
+    "infra": [
+      "AWS",
+      "Azure",
+      "Linux",
+      "Kali Linux",
+      "Docker",
+      "GitHub Actions",
+      "Vercel",
+      "Cloudflare"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "Supabase"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "VS Code"
+    ]
+  },
+  "skillicons": {
+    "all": "py,ts,js,rust,react,nextjs,tailwind,nodejs,html,css,cs,postgres,supabase,aws,azure,linux,kali,docker,git,github,githubactions,vscode,vercel,cloudflare",
+    "dev": "py,ts,js,rust,react,nextjs,tailwind,nodejs,html,css,cs",
+    "infra": "postgres,supabase,aws,azure,linux,kali,docker,githubactions,vercel,cloudflare",
+    "tools": "git,github,vscode"
+  },
+  "socials": [
+    {
+      "label": "Portfolio",
+      "url": "https://stellar-portfolio-beta.vercel.app",
+      "icon": "globe",
+      "handle": "stellar-portfolio-beta.vercel.app"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/markangelguevarra",
+      "icon": "linkedin",
+      "handle": "in/markangelguevarra"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MarkAngelGuevarra",
+      "icon": "github",
+      "handle": "@MarkAngelGuevarra"
+    },
+    {
+      "label": "Dev.to",
+      "url": "https://dev.to/markyy0411",
+      "icon": "devto",
+      "handle": "@markyy0411"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:marcangelguevarra@gmail.com",
+      "icon": "email",
+      "handle": "marcangelguevarra@gmail.com"
+    }
+  ],
+  "email": "marcangelguevarra@gmail.com",
+  "website": "https://stellar-portfolio-beta.vercel.app",
+  "blog": {
+    "url": "https://dev.to/markyy0411",
+    "feed": "https://dev.to/api/articles?username=markyy0411",
+    "sitemap": null
+  },
+  "blog_posts": [],
+  "more_projects": [],
+  "honors": [
+    "Champion — World Computer Hacker League (WHCL) 2025",
+    "Stellar Instaward Recipient — gigpay",
+    "Student Representative — Cisco Student Congress, Baliuag University CITE"
+  ],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [
+      "MarkAngelGuevarra",
+      "skills-introduction-to-github",
+      "my-github-intro",
+      "qwiklabs-test",
+      "kristinedump.github.io",
+      "student-registration"
+    ],
+    "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
+  },
+  "now": "Securing Stellar Soroban smart contracts and completing IT Operations internship at Telework PH.",
+  "wakatime": null,
+  "linkedin": {
+    "experience": "https://linkedin.com/in/markangelguevarra",
+    "certifications": "https://linkedin.com/in/markangelguevarra"
+  },
+  "cv": null,
+  "oss": {
+    "exclude": [],
+    "note": "Public repos never shown on the open-source card."
+  }
+}
