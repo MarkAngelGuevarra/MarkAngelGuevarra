@@ -1,6 +1,6 @@
 {
   "source": "graphql",
-  "collectedAt": "2026-12-23T06:17:28.211Z",
+  "collectedAt": "2026-12-23T07:54:34.798Z",
   "login": "MarkAngelGuevarra",
   "yearly": [
     {
@@ -1881,7 +1881,7 @@
         "weight": 278,
         "edges": [
           {
-            "size": 1106503,
+            "size": 1256595,
             "node": {
               "name": "JavaScript"
             }
@@ -2126,7 +2126,7 @@
         "weight": 12,
         "edges": [
           {
-            "size": 114936,
+            "size": 118389,
             "node": {
               "name": "JavaScript"
             }
@@ -2325,7 +2325,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1106503,
+            "size": 1256595,
             "node": {
               "name": "JavaScript"
             }
@@ -2495,7 +2495,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 114936,
+            "size": 118389,
             "node": {
               "name": "JavaScript"
             }
