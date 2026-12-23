@@ -192,3 +192,23 @@ test("generated README.md: all tiles referenced, all src/srcset exist, no emoji,
   assert.doesNotMatch(md, /\p{Extended_Pictographic}/u, "README contains an emoji");
   assert.doesNotMatch(md, FORBIDDEN_TYPOS, "README contains forbidden typo/reference");
 });
+
+test("education cards and README include all 22 certifications with scroll & portfolio links", async () => {
+  const p = JSON.parse(await readFile(path.join(ROOT, "data", "profile.json"), "utf8"));
+  assert.equal(p.certifications.length, 22);
+  for (const variant of ["education-light.svg", "education-dark.svg"]) {
+    const svg = await readFile(path.join(ROOT, "dist", "cards", variant), "utf8");
+    assert.match(svg, /class="cert-scroll"/, `${variant} missing cert-scroll animation`);
+    assert.match(svg, /class="cert-thumb"/, `${variant} missing cert-thumb scrollbar`);
+    for (const c of p.certifications) {
+      const prefix = c.name.slice(0, 18).replace(/&/g, "&amp;");
+      assert.ok(svg.includes(prefix), `${variant} missing certification: ${c.name}`);
+    }
+  }
+  const md = await readFile(path.join(REPO_ROOT, "README.md"), "utf8");
+  assert.match(md, /<details>/);
+  assert.match(md, /markguevarraportfolio\.me\/#certifications/);
+  for (const c of p.certifications) {
+    assert.ok(md.includes(c.name), `README.md missing certification in details table: ${c.name}`);
+  }
+});

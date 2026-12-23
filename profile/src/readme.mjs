@@ -8,6 +8,7 @@ import { SLOT } from "./cards/kit.mjs";
 const TEMPLATE = new URL("../templates/README.md", import.meta.url);
 const BASE = "profile/dist/cards";
 const attr = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const mdCell = (s) => String(s ?? "").replace(/\|/g, "\\|");
 const pct = (slot) => `${+((SLOT[slot] / SLOT.full) * 100).toFixed(2)}%`;
 
 export function tileHtml(tile) {
@@ -16,6 +17,26 @@ export function tileHtml(tile) {
     ? `<picture><source media="(prefers-color-scheme: dark)" srcset="${BASE}/${tile.key}-dark.svg"><img src="${BASE}/${tile.key}-light.svg" width="${w}" alt="${alt}"></picture>`
     : `<img src="${BASE}/${tile.key}.svg" width="${w}" alt="${alt}">`;
   return tile.href ? `<a href="${attr(tile.href)}">${img}</a>` : img;
+}
+
+function renderCertsTable(profile) {
+  const certs = profile?.certifications || [];
+  if (!certs.length) return "";
+  const portfolioUrl = profile.linkedin?.certifications || profile.website || "#";
+  const rows = certs.map((c, i) => {
+    const link = c.url && c.url !== "#" ? `[Verify](${c.url})` : `[Portfolio](${portfolioUrl})`;
+    return `| ${i + 1} | ${mdCell(c.name)} | ${mdCell(c.issuer)} | ${mdCell(c.year)} | ${link} |`;
+  });
+  return [
+    `<details>`,
+    `<summary><b>Browse all ${certs.length} certifications (full interactive list)</b></summary>`,
+    ``,
+    `| # | Certification | Issuer | Year | Verify |`,
+    `|:---:|:---|:---|:---:|:---:|`,
+    ...rows,
+    ``,
+    `</details>`,
+  ].join("\n");
 }
 
 export function renderReadme(ctx, tiles, template = readFileSync(TEMPLATE, "utf8")) {
@@ -27,6 +48,7 @@ export function renderReadme(ctx, tiles, template = readFileSync(TEMPLATE, "utf8
   });
   const orphan = tiles.filter((t) => !used.has(t));
   if (orphan.length) throw new Error(`tiles not placed by the README template: ${orphan.map((t) => t.key).join(", ")}`);
+  out = out.replace(/<!-- certs-table -->/g, () => renderCertsTable(ctx.profile));
   out = out.replace(/\{\{handle\}\}/g, ctx.profile.handle);
   return out;
 }

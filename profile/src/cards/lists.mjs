@@ -138,9 +138,9 @@ export function tiles(ctx) {
     list.forEach((p, i) => out.push({ key: `post-${slug(p.title)}`, slot: postSlot, group: "writing", href: p.url, alt: p.title, draw: (t) => postTile(p, i, t, postSlot) }));
   }
 
-  const { more } = capCertifications(profile.certifications || [], 2, 8);
+  const certs = profile.certifications || [];
   const liUrl = profile.linkedin?.certifications || profile.socials.find((s) => s.icon === "linkedin")?.url;
-  out.push(morePill("certs", more > 0 ? `+${more} more certifications` : "All certifications", liUrl, "half", "education"));
+  out.push(morePill("certs", `All ${certs.length} certifications on Portfolio`, liUrl, "half", "education"));
   out.push(morePill("experience", "Full experience on LinkedIn", profile.linkedin?.experience || liUrl, "half", "experience"));
 
   out.push(header("connect", "Connect", "say hi anywhere", "connect"));

@@ -7,11 +7,21 @@
   "summary": "BSIT 4 (Network Administration & Security Management) student at Baliuag University and WHCL 2025 Champion building secure Web3 protocols on Stellar Soroban, full-stack applications, and automated security tooling.",
   "availability": "Open to cybersecurity & Web3 roles",
   "current": {
-    "role": "IT Operations Intern",
-    "company": "Telework PH Outsourcing Solutions Inc.",
-    "since": "2026-08"
+    "role": "Founder & Lead Web3 Architect",
+    "company": "GigPay (SCF Instawards Grantee)",
+    "since": "2026-01"
   },
   "experience": [
+    {
+      "role": "Founder & Lead Web3 Architect",
+      "company": "GigPay (SCF Instawards Grantee)",
+      "start": "2026-01",
+      "end": null,
+      "highlights": [
+        "Recipient of Stellar Community Fund Instawards 2026",
+        "BCC 2026 keynote exhibitor; sub-5s Soroban escrow"
+      ]
+    },
     {
       "role": "IT Operations Intern",
       "company": "Telework PH Outsourcing Solutions Inc.",
@@ -23,21 +33,13 @@
       ]
     },
     {
-      "role": "Champion",
-      "company": "World Computer Hacker League (WHCL) 2025",
+      "role": "WHCL 2025 Champion & Cisco Delegate",
+      "company": "World Computer Hacker League & Cisco Congress",
       "start": "2025-01",
-      "end": "2025-12",
+      "end": "2026-01",
       "highlights": [
-        "Web3 and smart contract engineering"
-      ]
-    },
-    {
-      "role": "Student Representative",
-      "company": "Cisco Student Congress, Baliuag University CITE",
-      "start": "2024-01",
-      "end": "2024-12",
-      "highlights": [
-        "Represented Baliuag University CITE in networking and cyber defense"
+        "World Computer Hacker League (WHCL) 2025 Champion",
+        "Baliuag University delegate & CTF competitor (2026)"
       ]
     }
   ],
@@ -50,58 +52,193 @@
   ],
   "certifications": [
     {
-      "name": "Google Cybersecurity Professional",
-      "issuer": "Google",
-      "year": "2025"
+      "name": "FortiGate 7.6 Operator",
+      "issuer": "Fortinet",
+      "year": "2026",
+      "url": "https://training.fortinet.com"
     },
     {
-      "name": "Google SecOps (SIEM)",
-      "issuer": "Google",
-      "year": "2025"
+      "name": "Qualys Certified Specialist: VMDR",
+      "issuer": "Qualys",
+      "year": "2026",
+      "url": "https://www.qualys.com/training/"
+    },
+    {
+      "name": "Cybersecurity and Cloud Fundamentals 1.0",
+      "issuer": "Fortinet",
+      "year": "2026",
+      "url": "https://training.fortinet.com"
+    },
+    {
+      "name": "Introduction to Next Generation Firewall 1.0",
+      "issuer": "Fortinet",
+      "year": "2026",
+      "url": "https://training.fortinet.com"
     },
     {
       "name": "Google IT Automation with Python",
       "issuer": "Google",
-      "year": "2025"
+      "year": "2026",
+      "url": "https://www.credly.com/badges/ac8499cf-025c-4b72-84b1-92f836ad95b7"
     },
     {
-      "name": "AWS Cloud Operations",
+      "name": "Google Cybersecurity Professional",
+      "issuer": "Google",
+      "year": "2026",
+      "url": "https://www.credly.com/badges/851998ed-3d5b-4ed3-93b5-63ec5bb29e60"
+    },
+    {
+      "name": "AWS Academy Graduate: Cloud Operations",
       "issuer": "AWS",
-      "year": "2025"
+      "year": "2026",
+      "url": "https://www.credly.com/org/amazon-web-services/badge/aws-academy-graduate-aws-academy-cloud-operations"
     },
     {
-      "name": "Cisco Networking & Cyber Defense",
+      "name": "Introduction to Modern AI",
       "issuer": "Cisco",
-      "year": "2025"
+      "year": "2026",
+      "url": "https://www.credly.com/badges/b0527a73-a92c-4ab2-85dd-27e529084793"
     },
     {
-      "name": "Microsoft Office Specialist (950/1000)",
+      "name": "Ethical Hacker",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/b5d36473-5cfb-4281-85ea-a4f26ae85439"
+    },
+    {
+      "name": "Linux Essentials",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/dd8c9f3f-ebc3-4b1c-bafe-ba3721074683"
+    },
+    {
+      "name": "Networking Basics",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/3fd3c79f-1906-4631-a788-986747166767"
+    },
+    {
+      "name": "Operating Systems Basics",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/f7bc993d-1a03-4257-af44-911cce59d82a"
+    },
+    {
+      "name": "Computer Hardware Basics",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/5d7f447d-c596-49f3-b780-cfb8a831c15d"
+    },
+    {
+      "name": "IT Essentials",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/8c6d1b2e-3905-424e-ae40-0cffdded1655"
+    },
+    {
+      "name": "Introduction to IoT",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/14ff4624-5864-47c4-8068-2b35bbd08f8c"
+    },
+    {
+      "name": "Introduction to Data Science",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/e96f5357-69b0-4416-ad9d-d51818948396"
+    },
+    {
+      "name": "Data Analytics Essentials",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/87cb6c58-e1d1-48c7-96d6-bf68b7b1f243"
+    },
+    {
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/437f35d9-be6e-42d4-90f7-3b221725e2d5"
+    },
+    {
+      "name": "Digital Awareness",
+      "issuer": "Cisco",
+      "year": "2025",
+      "url": "https://www.credly.com/badges/c425f47e-9cb1-4262-95a2-e55f5f630cc4"
+    },
+    {
+      "name": "Smartbooks & Power BI DBMS",
+      "issuer": "FIT Academy",
+      "year": "2025",
+      "url": "https://www.markguevarraportfolio.me/#certifications"
+    },
+    {
+      "name": "Microsoft Office Specialist: Excel Associate",
       "issuer": "Microsoft",
-      "year": "2024"
+      "year": "2024",
+      "url": "https://verify.certiport.com"
+    },
+    {
+      "name": "Introduction to Cybersecurity 1",
+      "issuer": "East West",
+      "year": "2024",
+      "url": "https://www.markguevarraportfolio.me/#certifications"
     }
   ],
   "projects": [
     {
       "name": "gigpay",
-      "description": "Non-custodial freelance escrow on Stellar Soroban (Stellar Instaward recipient).",
+      "description": "SCF Instawards 2026 decentralized milestone escrow on Stellar Soroban.",
       "stack": [
-        "JavaScript",
-        "Stellar Soroban",
-        "Web3"
+        "Rust",
+        "Soroban",
+        "React"
       ],
       "repo": "MarkAngelGuevarra/gigpay",
-      "url": "https://www.gigpay.tech"
+      "url": "https://gigpay.tech"
     },
     {
       "name": "klass-pay",
-      "description": "Web3 classroom and campus payment platform on Stellar.",
+      "description": "APAC Stellar Demo Day finalist; gasless split-payment protocol on Soroban.",
       "stack": [
         "TypeScript",
-        "Next.js",
+        "Soroban",
         "Stellar"
       ],
       "repo": "MarkAngelGuevarra/klass-pay",
       "url": "https://klass-pay.vercel.app"
+    },
+    {
+      "name": "soroban-auditor",
+      "description": "Python AST static security analyzer (SAST) for Rust Soroban smart contracts.",
+      "stack": [
+        "Python",
+        "AST",
+        "SAST"
+      ],
+      "repo": "MarkAngelGuevarra/soroban-auditor",
+      "url": null
+    },
+    {
+      "name": "Packet-Tracer-Labs",
+      "description": "Multi-site Cisco IOS OSPF, IPSec/GRE VPN, VLAN & security topologies.",
+      "stack": [
+        "Cisco IOS",
+        "OSPF",
+        "IPSec VPN"
+      ],
+      "repo": "MarkAngelGuevarra/Packet-Tracer-Labs",
+      "url": null
+    },
+    {
+      "name": "mms-prototype",
+      "description": "Baliuag University centralized Maintenance & Monitoring System (RBAC + ticketing).",
+      "stack": [
+        "JavaScript",
+        "RBAC",
+        "Vercel"
+      ],
+      "repo": "MarkAngelGuevarra/mms-prototype",
+      "url": "https://mms-prototype-liart.vercel.app"
     },
     {
       "name": "zk-compliance-gate",
@@ -113,39 +250,6 @@
       ],
       "repo": "MarkAngelGuevarra/zk-compliance-gate",
       "url": "https://zk-compliance-gate.vercel.app"
-    },
-    {
-      "name": "gigpay-shield",
-      "description": "Security and verification shield for Web3 escrow workflows.",
-      "stack": [
-        "TypeScript",
-        "Security",
-        "Web3"
-      ],
-      "repo": "MarkAngelGuevarra/gigpay-shield",
-      "url": "https://gigpay-shield-green.vercel.app"
-    },
-    {
-      "name": "padalax",
-      "description": "Cross-border remittance web application.",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Tailwind CSS"
-      ],
-      "repo": "MarkAngelGuevarra/padalax",
-      "url": "https://padalax.vercel.app"
-    },
-    {
-      "name": "soroban-auditor",
-      "description": "Hybrid Python AST static security analyzer (SAST) for Stellar Soroban smart contracts.",
-      "stack": [
-        "Python",
-        "AST",
-        "SAST"
-      ],
-      "repo": "MarkAngelGuevarra/soroban-auditor",
-      "url": null
     }
   ],
   "skills": {
@@ -193,9 +297,9 @@
   "socials": [
     {
       "label": "Portfolio",
-      "url": "https://stellar-portfolio-beta.vercel.app",
+      "url": "https://www.markguevarraportfolio.me",
       "icon": "globe",
-      "handle": "stellar-portfolio-beta.vercel.app"
+      "handle": "markguevarraportfolio.me"
     },
     {
       "label": "LinkedIn",
@@ -223,7 +327,7 @@
     }
   ],
   "email": "marcangelguevarra@gmail.com",
-  "website": "https://stellar-portfolio-beta.vercel.app",
+  "website": "https://www.markguevarraportfolio.me",
   "blog": {
     "url": "https://dev.to/markyy0411",
     "feed": "https://dev.to/api/articles?username=markyy0411",
@@ -233,8 +337,8 @@
   "more_projects": [],
   "honors": [
     "Champion — World Computer Hacker League (WHCL) 2025",
-    "Stellar Instaward Recipient — gigpay",
-    "Student Representative — Cisco Student Congress, Baliuag University CITE"
+    "Stellar Community Fund (SCF) Instawards Grantee 2026 — GigPay",
+    "Baliuag University Delegate — Cisco Student Congress 2026"
   ],
   "projects_auto": {
     "enabled": true,
@@ -249,13 +353,13 @@
     ],
     "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
   },
-  "now": "Securing Stellar Soroban smart contracts and completing IT Operations internship at Telework PH.",
+  "now": "Building GigPay on Stellar Soroban (SCF Instawards Grantee) and advancing enterprise cybersecurity.",
   "wakatime": null,
   "linkedin": {
     "experience": "https://linkedin.com/in/markangelguevarra",
-    "certifications": "https://linkedin.com/in/markangelguevarra"
+    "certifications": "https://www.markguevarraportfolio.me/#certifications"
   },
-  "cv": null,
+  "cv": "https://www.markguevarraportfolio.me/resume.pdf",
   "oss": {
     "exclude": [],
     "note": "Public repos never shown on the open-source card."

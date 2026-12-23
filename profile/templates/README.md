@@ -2,6 +2,10 @@
 
 <div align="center"><!-- tiles: hero --></div>
 
-<div align="center"><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: now --><!-- tiles: career --><!-- tiles: more --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: h-shipped --><!-- tiles: shipped --><!-- tiles: h-writing --><!-- tiles: writing --><!-- tiles: stack --><!-- tiles: h-connect --><!-- tiles: socials --></div>
+<div align="center"><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: now --><!-- tiles: career --><!-- tiles: more --></div>
+
+<!-- certs-table -->
+
+<div align="center"><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: h-shipped --><!-- tiles: shipped --><!-- tiles: h-writing --><!-- tiles: writing --><!-- tiles: stack --><!-- tiles: h-connect --><!-- tiles: socials --></div>
 
 <div align="center"><!-- tiles: footer --><!-- tiles: cta --></div>

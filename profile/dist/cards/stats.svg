@@ -14,6 +14,8 @@
 .draw{animation:draw .9s cubic-bezier(.45,0,.2,1) both}
 .ring{animation:ring .9s cubic-bezier(.2,.8,.2,1) both}
 .shine{animation:shine 1.1s cubic-bezier(.4,0,.2,1) both}
+.cert-scroll{animation:certScroll var(--dur,38s) linear infinite}
+.cert-thumb{animation:certThumb var(--dur,38s) linear infinite}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
@@ -25,6 +27,8 @@
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes ring{from{stroke-dashoffset:var(--p)}to{stroke-dashoffset:0}}
 @keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
+@keyframes certScroll{0%{transform:translateY(0)}100%{transform:translateY(var(--dist,-572px))}}
+@keyframes certThumb{0%{transform:translateY(0)}94%{transform:translateY(var(--thumb,200px))}100%{transform:translateY(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card"><path d="M45 0H389C429.95 0 434 4.05 434 45V495C434 535.95 429.95 540 389 540H45C4.05 540 0 535.95 0 495V45C0 4.05 4.05 0 45 0Z"/></clipPath></defs>
 <g transform="translate(8 8)">
