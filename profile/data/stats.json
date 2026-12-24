@@ -1,6 +1,6 @@
 {
   "source": "graphql",
-  "collectedAt": "2026-12-23T07:54:34.798Z",
+  "collectedAt": "2026-12-24T07:55:27.378Z",
   "login": "MarkAngelGuevarra",
   "yearly": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "year": 2026,
-      "count": 1072
+      "count": 1098
     }
   ],
   "oss": {
@@ -21,35 +21,30 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "gigpay",
-    "url": "https://github.com/MarkAngelGuevarra/gigpay",
-    "description": null,
-    "pushedAt": "2026-12-23"
+    "name": "gigpay-media",
+    "url": "https://github.com/MarkAngelGuevarra/gigpay-media",
+    "description": "Public videos for GigPay's social posts",
+    "pushedAt": "2026-12-24"
   },
   "createdAt": "2025-02-27T05:35:09Z",
   "followers": 0,
   "following": 1,
   "allTime": {
-    "contributions": 1081,
-    "commits": 1056,
-    "prs": 15,
+    "contributions": 1107,
+    "commits": 1077,
+    "prs": 19,
     "issues": 0,
     "reviews": 0,
     "restricted": 18
   },
   "recent": {
-    "contributions": 1072,
-    "commits": 1035,
-    "prs": 15,
+    "contributions": 1098,
+    "commits": 1056,
+    "prs": 19,
     "issues": 0,
     "reviews": 0,
     "restricted": 11,
     "days": [
-      {
-        "date": "2025-12-23",
-        "contributionCount": 0,
-        "weekday": 2
-      },
       {
         "date": "2025-12-24",
         "contributionCount": 0,
@@ -1862,26 +1857,31 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 6,
+        "contributionCount": 8,
         "weekday": 1
       },
       {
         "date": "2026-12-22",
-        "contributionCount": 15,
+        "contributionCount": 16,
         "weekday": 2
       },
       {
         "date": "2026-12-23",
         "contributionCount": 6,
         "weekday": 3
+      },
+      {
+        "date": "2026-12-24",
+        "contributionCount": 23,
+        "weekday": 4
       }
     ],
     "languageWeights": [
       {
-        "weight": 278,
+        "weight": 297,
         "edges": [
           {
-            "size": 1256595,
+            "size": 1362045,
             "node": {
               "name": "JavaScript"
             }
@@ -1905,7 +1905,7 @@
             }
           },
           {
-            "size": 23153,
+            "size": 23522,
             "node": {
               "name": "CSS"
             }
@@ -2205,17 +2205,6 @@
         "weight": 5,
         "edges": [
           {
-            "size": 44771,
-            "node": {
-              "name": "Visual Basic .NET"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
             "size": 198310,
             "node": {
               "name": "JavaScript"
@@ -2231,6 +2220,17 @@
             "size": 25149,
             "node": {
               "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 44771,
+            "node": {
+              "name": "Visual Basic .NET"
             }
           }
         ]
@@ -2268,11 +2268,7 @@
         ]
       },
       {
-        "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
+        "weight": 2,
         "edges": []
       },
       {
@@ -2311,12 +2307,20 @@
       {
         "weight": 1,
         "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
       }
     ]
   },
   "repos": {
-    "total": 25,
-    "public": 25,
+    "total": 26,
+    "public": 26,
     "private": 0,
     "stars": 2,
     "forks": 0,
@@ -2325,7 +2329,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1256595,
+            "size": 1362045,
             "node": {
               "name": "JavaScript"
             }
@@ -2349,7 +2353,7 @@
             }
           },
           {
-            "size": 23153,
+            "size": 23522,
             "node": {
               "name": "CSS"
             }
@@ -2361,6 +2365,10 @@
             }
           }
         ]
+      },
+      {
+        "weight": 1,
+        "edges": []
       },
       {
         "weight": 1,
@@ -2736,6 +2744,14 @@
   },
   "recentRepos": [
     {
+      "name": "gigpay-media",
+      "url": "https://github.com/MarkAngelGuevarra/gigpay-media",
+      "description": "Public videos for GigPay's social posts",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-12-24"
+    },
+    {
       "name": "stellar-portfolio",
       "url": "https://github.com/MarkAngelGuevarra/stellar-portfolio",
       "description": null,
@@ -2774,14 +2790,6 @@
       "language": "HTML",
       "stars": 0,
       "pushedAt": "2026-09-01"
-    },
-    {
-      "name": "GuevarraPortfolio",
-      "url": "https://github.com/MarkAngelGuevarra/GuevarraPortfolio",
-      "description": null,
-      "language": "HTML",
-      "stars": 0,
-      "pushedAt": "2026-09-01"
     }
   ],
   "projects": {
@@ -2789,7 +2797,7 @@
       "stars": 1,
       "forks": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-12-23T06:15:59Z"
+      "pushedAt": "2026-12-24T06:46:04Z"
     },
     "MarkAngelGuevarra/klass-pay": {
       "stars": 0,
