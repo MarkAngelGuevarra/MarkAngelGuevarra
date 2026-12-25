@@ -1,6 +1,6 @@
 {
   "source": "graphql",
-  "collectedAt": "2026-12-24T07:55:27.378Z",
+  "collectedAt": "2026-12-25T08:09:56.563Z",
   "login": "MarkAngelGuevarra",
   "yearly": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "year": 2026,
-      "count": 1098
+      "count": 1109
     }
   ],
   "oss": {
@@ -21,35 +21,30 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "gigpay-media",
-    "url": "https://github.com/MarkAngelGuevarra/gigpay-media",
-    "description": "Public videos for GigPay's social posts",
+    "name": "gigpay",
+    "url": "https://github.com/MarkAngelGuevarra/gigpay",
+    "description": null,
     "pushedAt": "2026-12-24"
   },
   "createdAt": "2025-02-27T05:35:09Z",
   "followers": 0,
   "following": 1,
   "allTime": {
-    "contributions": 1107,
-    "commits": 1077,
-    "prs": 19,
+    "contributions": 1118,
+    "commits": 1086,
+    "prs": 21,
     "issues": 0,
     "reviews": 0,
     "restricted": 18
   },
   "recent": {
-    "contributions": 1098,
-    "commits": 1056,
-    "prs": 19,
+    "contributions": 1109,
+    "commits": 1065,
+    "prs": 21,
     "issues": 0,
     "reviews": 0,
     "restricted": 11,
     "days": [
-      {
-        "date": "2025-12-24",
-        "contributionCount": 0,
-        "weekday": 3
-      },
       {
         "date": "2025-12-25",
         "contributionCount": 0,
@@ -1872,16 +1867,21 @@
       },
       {
         "date": "2026-12-24",
-        "contributionCount": 23,
+        "contributionCount": 31,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "contributionCount": 3,
+        "weekday": 5
       }
     ],
     "languageWeights": [
       {
-        "weight": 297,
+        "weight": 306,
         "edges": [
           {
-            "size": 1362045,
+            "size": 1437717,
             "node": {
               "name": "JavaScript"
             }
@@ -1893,13 +1893,13 @@
             }
           },
           {
-            "size": 71393,
+            "size": 71121,
             "node": {
               "name": "PLpgSQL"
             }
           },
           {
-            "size": 40040,
+            "size": 28809,
             "node": {
               "name": "TypeScript"
             }
@@ -2205,6 +2205,17 @@
         "weight": 5,
         "edges": [
           {
+            "size": 44771,
+            "node": {
+              "name": "Visual Basic .NET"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
             "size": 198310,
             "node": {
               "name": "JavaScript"
@@ -2220,17 +2231,6 @@
             "size": 25149,
             "node": {
               "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
-            "size": 44771,
-            "node": {
-              "name": "Visual Basic .NET"
             }
           }
         ]
@@ -2273,6 +2273,18 @@
       },
       {
         "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
         "edges": [
           {
             "size": 10559,
@@ -2303,18 +2315,6 @@
             }
           }
         ]
-      },
-      {
-        "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
-        "edges": []
       }
     ]
   },
@@ -2329,7 +2329,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1362045,
+            "size": 1437717,
             "node": {
               "name": "JavaScript"
             }
@@ -2341,13 +2341,13 @@
             }
           },
           {
-            "size": 71393,
+            "size": 71121,
             "node": {
               "name": "PLpgSQL"
             }
           },
           {
-            "size": 40040,
+            "size": 28809,
             "node": {
               "name": "TypeScript"
             }
@@ -2797,7 +2797,7 @@
       "stars": 1,
       "forks": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-12-24T06:46:04Z"
+      "pushedAt": "2026-12-24T16:32:40Z"
     },
     "MarkAngelGuevarra/klass-pay": {
       "stars": 0,
