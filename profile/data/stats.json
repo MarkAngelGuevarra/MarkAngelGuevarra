@@ -1,6 +1,6 @@
 {
   "source": "graphql",
-  "collectedAt": "2026-12-25T08:09:56.563Z",
+  "collectedAt": "2026-12-26T07:50:26.666Z",
   "login": "MarkAngelGuevarra",
   "yearly": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "year": 2026,
-      "count": 1109
+      "count": 1117
     }
   ],
   "oss": {
@@ -24,32 +24,27 @@
     "name": "gigpay",
     "url": "https://github.com/MarkAngelGuevarra/gigpay",
     "description": null,
-    "pushedAt": "2026-12-24"
+    "pushedAt": "2026-12-26"
   },
   "createdAt": "2025-02-27T05:35:09Z",
   "followers": 0,
   "following": 1,
   "allTime": {
-    "contributions": 1118,
-    "commits": 1086,
-    "prs": 21,
+    "contributions": 1126,
+    "commits": 1091,
+    "prs": 24,
     "issues": 0,
     "reviews": 0,
     "restricted": 18
   },
   "recent": {
-    "contributions": 1109,
-    "commits": 1065,
-    "prs": 21,
+    "contributions": 1117,
+    "commits": 1070,
+    "prs": 24,
     "issues": 0,
     "reviews": 0,
     "restricted": 11,
     "days": [
-      {
-        "date": "2025-12-25",
-        "contributionCount": 0,
-        "weekday": 4
-      },
       {
         "date": "2025-12-26",
         "contributionCount": 0,
@@ -1872,13 +1867,18 @@
       },
       {
         "date": "2026-12-25",
-        "contributionCount": 3,
+        "contributionCount": 8,
         "weekday": 5
+      },
+      {
+        "date": "2026-12-26",
+        "contributionCount": 3,
+        "weekday": 6
       }
     ],
     "languageWeights": [
       {
-        "weight": 306,
+        "weight": 310,
         "edges": [
           {
             "size": 1437717,
@@ -2205,17 +2205,6 @@
         "weight": 5,
         "edges": [
           {
-            "size": 44771,
-            "node": {
-              "name": "Visual Basic .NET"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 5,
-        "edges": [
-          {
             "size": 198310,
             "node": {
               "name": "JavaScript"
@@ -2236,6 +2225,17 @@
         ]
       },
       {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 44771,
+            "node": {
+              "name": "Visual Basic .NET"
+            }
+          }
+        ]
+      },
+      {
         "weight": 4,
         "edges": []
       },
@@ -2249,6 +2249,10 @@
             }
           }
         ]
+      },
+      {
+        "weight": 3,
+        "edges": []
       },
       {
         "weight": 2,
@@ -2266,22 +2270,6 @@
             }
           }
         ]
-      },
-      {
-        "weight": 2,
-        "edges": []
-      },
-      {
-        "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
-        "edges": []
       },
       {
         "weight": 1,
@@ -2315,6 +2303,18 @@
             }
           }
         ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
       }
     ]
   },
@@ -2744,20 +2744,20 @@
   },
   "recentRepos": [
     {
-      "name": "gigpay-media",
-      "url": "https://github.com/MarkAngelGuevarra/gigpay-media",
-      "description": "Public videos for GigPay's social posts",
-      "language": null,
-      "stars": 0,
-      "pushedAt": "2026-12-24"
-    },
-    {
       "name": "stellar-portfolio",
       "url": "https://github.com/MarkAngelGuevarra/stellar-portfolio",
       "description": null,
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-11-08"
+      "pushedAt": "2026-12-26"
+    },
+    {
+      "name": "gigpay-media",
+      "url": "https://github.com/MarkAngelGuevarra/gigpay-media",
+      "description": "Public videos for GigPay's social posts",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-12-25"
     },
     {
       "name": "remitbridge",
@@ -2797,7 +2797,7 @@
       "stars": 1,
       "forks": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-12-24T16:32:40Z"
+      "pushedAt": "2026-12-26T00:46:05Z"
     },
     "MarkAngelGuevarra/klass-pay": {
       "stars": 0,
@@ -2815,7 +2815,7 @@
       "stars": 0,
       "forks": 0,
       "language": null,
-      "pushedAt": "2026-09-01T02:59:16Z"
+      "pushedAt": "2026-12-26T00:34:35Z"
     },
     "MarkAngelGuevarra/mms-prototype": {
       "stars": 0,
